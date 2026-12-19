@@ -1,11 +1,14 @@
 
 import './App.css'
+import GameBoard from './components/GameBoard'
+import MainPage from './components/MainPage'
 
 function App() {
 
   return (
     <>
-      <h3>Mastermind</h3>
+      {/* <MainPage /> */}
+      <GameBoard />
     </>
   )
 }
